@@ -1,0 +1,185 @@
+{
+  "year": 2026,
+  "title": "Adventskalender",
+  "lead": "24 Türchen, 24 kleine Quäntchen. Öffne jeden Tag ein Kleeblatt und nimm dir ein Stück Wärme mit.",
+  "placeholderNote": "Alle Türchen-Texte sind Beispieltexte zur Ansicht und noch nicht freigegeben. Bitte vor dem Livegang ersetzen.",
+  "wishes": {
+    "enabled": true,
+    "endpoint": "",
+    "maxLength": 200,
+    "retentionNote": "Wünsche nur so lange speichern, wie die Aktion läuft, danach löschen. Frist in der Datenschutzerklärung festlegen."
+  },
+  "tree": {
+    "enabled": true
+  },
+  "doors": [
+    {
+      "day": 1,
+      "title": "Ein kleines Quäntchen",
+      "text": "Manchmal reicht schon ein kleiner Anstoß, damit sich etwas zum Guten wendet. Heute darfst du merken: du bist nicht allein.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 2,
+      "title": "Glück, das sich teilt",
+      "text": "Glück wird größer, wenn man es teilt. Wem könntest du heute ein kleines Lächeln, eine Nachricht oder eine helfende Hand schenken?",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 3,
+      "title": "Hilfe hat viele Gesichter",
+      "text": "Hilfe muss nicht groß sein, um Großes zu bewirken. Manchmal ist es ein offenes Ohr. Manchmal eine Chance, die vorher unerreichbar schien.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 4,
+      "title": "Gemeinsam statt einsam",
+      "text": "Hinter jedem Quäntchen Glück stehen Menschen, die füreinander da sind. Heute gilt der Claim ganz direkt: du gehörst dazu.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 5,
+      "title": "Ein Wunsch darf klein sein",
+      "text": "Nicht jeder Wunsch muss laut sein. Was wäre ein kleines, ehrliches Quäntchen, das dir oder jemandem in deiner Nähe guttun würde?",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 6,
+      "title": "Mut für den nächsten Schritt",
+      "text": "Wir möchten nicht nur helfen, wenn etwas fehlt. Sondern auch ermöglichen, was sonst vielleicht niemals möglich wäre. Welcher nächste Schritt darf heute mutig sein?",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 7,
+      "title": "Wärme in der Winterzeit",
+      "text": "Dezember kann kalt und laut sein. Ein warmes Wort, ein gemeinsamer Moment, ein stilles Dasein: das kann schon ein ganzes Quäntchen Glück sein.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 8,
+      "title": "Für Familien, die Kraft brauchen",
+      "text": "Wenn ein Kind schwer krank ist, steht oft die ganze Familie unter Strom. Heute denken wir an Orte der Geborgenheit und an die Menschen, die sie möglich machen.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 9,
+      "title": "Talente verdienen eine Chance",
+      "text": "Große Träume sollen nicht an fehlenden Möglichkeiten scheitern. Wen könntest du heute ermutigen, seinen Weg weiterzugehen?",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 10,
+      "title": "Orte zum Lernen und Spielen",
+      "text": "Wir fördern Orte, an denen Kinder lernen und spielen. Ein Hof, eine Turnhalle, ein Raum zum Ankommen: auch das ist ein Quäntchen Glück.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 11,
+      "title": "Sport, der verbindet",
+      "text": "Sport bringt Menschen zusammen. Ob großes Turnier oder kleine Mannschaft: heute feiern wir den Mut, gemeinsam etwas zu wagen.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 12,
+      "title": "Die Mitte des Advents",
+      "text": "Zwölf Türchen sind offen, zwölf warten noch. Nimm dir einen Atemzug. Welches kleine Glück ist heute schon da, auch wenn der Tag voll ist?",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 13,
+      "title": "Tiere brauchen uns auch",
+      "text": "Auch Tiere liegen uns am Herzen. Eine Patenschaft, ein Pflegetag, ein liebevoller Blick: Fürsorge macht vor der Stalltür nicht halt.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 14,
+      "title": "Geschichten, die uns erreichen",
+      "text": "Manchmal melden sich Menschen mit ihrer Geschichte. Dann schauen wir gemeinsam, was möglich ist. Deine Geschichte darf heute auch einen Platz haben.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 15,
+      "title": "Viele kleine Beiträge",
+      "text": "Aus vielen kleinen Quäntchen kann etwas ganz Großes entstehen. Dein Beitrag zählt, auch wenn er dir selbst klein vorkommt.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 16,
+      "title": "Zusammenkommen",
+      "text": "Workshops, Stände, ein Gespräch zwischendurch: wir bringen Menschen zusammen. Wo könntest du heute jemanden einladen, dabei zu sein?",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 17,
+      "title": "Hoffnung schenken",
+      "text": "Wir sind dort, wo Unterstützung gebraucht wird. Hoffnung ist kein großes Versprechen, sondern oft nur: ich bleibe an deiner Seite.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 18,
+      "title": "Neue Perspektiven",
+      "text": "Ein Quäntchen Glück kann Leben verändern. Nicht immer sofort, nicht immer laut. Manchmal öffnet sich einfach ein neues Fenster.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 19,
+      "title": "Für Berlin und darüber hinaus",
+      "text": "Der Verein ist fest in Berlin verwurzelt und hilft dort, wo Hilfe gebraucht wird. Heute senden wir ein Quäntchen in deine Straße, in dein Kiez, zu dir.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 20,
+      "title": "Fast geschafft",
+      "text": "Noch ein paar Türchen, dann ist Heiligabend da. Gönn dir heute etwas Sanftes: eine Pause, einen Spaziergang, ein ehrliches Dankeschön an dich selbst.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 21,
+      "title": "Licht anzünden",
+      "text": "Wenn die Tage kurz sind, zählt jedes Licht. Zünd eines an für jemanden, den du magst, und eines für dich.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 22,
+      "title": "Danke sagen",
+      "text": "Hinter der Vereinsarbeit stehen Ehrenamtliche, die ihre Zeit schenken. Heute ist ein Tag zum Danke-Sagen: an sie, und an dich, wenn du mithelfen möchtest.",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 23,
+      "title": "Der Tag vor dem Fest",
+      "text": "Morgen ist Heiligabend. Was wäre ein kleines, erfüllbares Glück, das du dir oder einem Menschen in deiner Nähe noch schenken kannst?",
+      "example": true,
+      "amount": null
+    },
+    {
+      "day": 24,
+      "title": "Heiligabend",
+      "text": "Heute schließen wir den Kalender und lassen die Tür offen: für Wärme, für Zusammenhalt, für das nächste Quäntchen Glück im neuen Jahr. Gemeinsam statt einsam.",
+      "example": true,
+      "amount": null
+    }
+  ]
+}

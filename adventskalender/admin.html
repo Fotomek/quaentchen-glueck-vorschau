@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Ziehung (intern) – Quäntchen Glück e. V. (Vorschau)</title>
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="stylesheet" href="qg-adventskalender.css">
+  <style>
+    html,body{margin:0;background:#FCFCF7}
+    .qg-seite-leiste{background:#043525;color:#E9F2E2;font-size:.88rem;text-align:center;padding:.45rem 1rem}
+    .qg-seite-kopf{background:rgba(252,252,247,.96);border-bottom:1px solid #D9E2CF}
+    .qg-seite-kopf-inner{width:min(100% - 2rem,860px);margin:0 auto;display:flex;align-items:center;justify-content:space-between;min-height:64px}
+    .qg-seite-marke{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+    .qg-seite-marke .bild{width:44px;height:41px}
+    .qg-seite-marke .wort{width:148px;height:28px}
+    .qg-seite-kopf a.back{color:#074F37;font-weight:600}
+  </style>
+</head>
+<body>
+  <p class="qg-seite-leiste">Entwurf, nicht veröffentlicht · interne Ziehung · kein Live-Zugangsschutz</p>
+  <header class="qg-seite-kopf">
+    <div class="qg-seite-kopf-inner">
+      <a class="qg-seite-marke" href="adventskalender.html">
+        <img class="bild" src="assets/img/quaentchen-glueck-logo-bildmarke.svg" width="44" height="41" alt="">
+        <img class="wort" src="assets/img/quaentchen-glueck-logo-wortmarke.svg" width="148" height="28" alt="Quäntchen Glück e.V.">
+      </a>
+      <a class="back" href="adventskalender.html?qgtest=1">Zur Vorschau</a>
+    </div>
+  </header>
+  <main>
+    <div id="qg-adventskalender" data-qg-adventskalender data-qg-mode="admin" data-inhalte="inhalte.json"></div>
+  </main>
+  <script src="qg-adventskalender.js" defer></script>
+</body>
+</html>
