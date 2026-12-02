@@ -1,0 +1,416 @@
+/* Quäntchen Glück e. V. – Adventskalender-Modul
+   Farben und Schriften exakt aus dem Bestand, keine neue Gestaltung.
+   Quellen siehe ANLEITUNG.md, Abschnitt „Herkunft von Farbe, Schrift und Icon“. */
+
+@font-face{
+  font-family:"Poppins";
+  src:url("assets/fonts/Poppins-Regular.woff2") format("woff2");
+  font-weight:400;font-style:normal;font-display:swap;
+}
+@font-face{
+  font-family:"Poppins";
+  src:url("assets/fonts/Poppins-SemiBold.woff2") format("woff2");
+  font-weight:600;font-style:normal;font-display:swap;
+}
+@font-face{
+  font-family:"Poppins";
+  src:url("assets/fonts/Poppins-Bold.woff2") format("woff2");
+  font-weight:700;font-style:normal;font-display:swap;
+}
+@font-face{
+  font-family:"Asap Logo";
+  src:url("assets/fonts/Asap-Variable-wdth75-100-wght400-700.woff2") format("woff2");
+  font-weight:400 700;font-stretch:75% 100%;font-style:normal;font-display:swap;
+}
+@font-face{
+  font-family:"Dancing Script";
+  src:url("assets/fonts/DancingScript-Regular.woff2") format("woff2");
+  font-weight:400;font-style:normal;font-display:swap;
+}
+
+
+:root{
+  --qg-gruen-hell:#92CB0D;
+  --qg-gruen-dunkel:#074F37;
+  --qg-gruen-tief:#043525;
+  --qg-gruen-zart:#EEF6DC;
+  --qg-creme:#FCFCF7;
+  --qg-weiss:#FFFFFF;
+  --qg-text:#14231C;
+  --qg-text-2:#3A4A42;
+  --qg-linie:#D9E2CF;
+  --qg-akzent:#3F7A05;
+  --qg-auf-dunkel:#EAF4E0;
+  --qg-fuss-text:#E9F2E2;
+  --qg-ph-bg:#FFF0A6;
+  --qg-ph-text:#3B2F00;
+  --qg-ph-rand:#A27B00;
+  --qg-logo-dunkel:#0A4A30;
+  --qg-logo-hell:#90BE20;
+  --qg-radius:18px;
+  --qg-schatten:0 10px 30px rgba(7,79,55,.10);
+  --qg-font-head:"Asap Logo","Poppins","Arial Narrow",system-ui,sans-serif;
+  --qg-font-text:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --qg-font-akzent:"Dancing Script",cursive;
+}
+
+.qg-advent{
+  /* Website Version B, live base.css (fotomek.github.io/quaentchen-glueck-vorschau/assets/css/base.css) */
+  --qg-gruen-hell:#92CB0D;
+  --qg-gruen-dunkel:#074F37;
+  --qg-gruen-tief:#043525;
+  --qg-gruen-zart:#EEF6DC;
+  --qg-creme:#FCFCF7;
+  --qg-weiss:#FFFFFF;
+  --qg-text:#14231C;
+  --qg-text-2:#3A4A42;
+  --qg-linie:#D9E2CF;
+  --qg-akzent:#3F7A05;          /* Akzenttext auf Hell: CD 17.11. + LP .akzent / .hero h1 .akzent */
+  --qg-auf-dunkel:#EAF4E0;      /* variante-b/style.css .dunkel */
+  --qg-fuss-text:#E9F2E2;       /* live/local base.css .fuss */
+  --qg-ph-bg:#FFF0A6;           /* Platzhalter-Marke, base.css .ph */
+  --qg-ph-text:#3B2F00;
+  --qg-ph-rand:#A27B00;
+  --qg-logo-dunkel:#0A4A30;     /* CD 17.11., Manuel-Logo 15.11. */
+  --qg-logo-hell:#90BE20;       /* CD 17.11., Manuel-Logo 15.11. (Türen nutzen Website-#92CB0D) */
+  --qg-radius:18px;
+  --qg-schatten:0 10px 30px rgba(7,79,55,.10);
+  --qg-font-head:"Asap Logo","Poppins","Arial Narrow",system-ui,sans-serif;
+  --qg-font-text:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --qg-font-akzent:"Dancing Script",cursive;
+  box-sizing:border-box;
+  font-family:var(--qg-font-text);
+  font-weight:400;
+  font-size:1.0625rem;
+  line-height:1.6;
+  color:var(--qg-text);
+  background:var(--qg-creme);
+  max-width:1180px;
+  margin:0 auto;
+  padding:1.25rem 1.25rem 2.5rem;
+  -webkit-text-size-adjust:100%;
+}
+.qg-advent *,.qg-advent *::before,.qg-advent *::after{box-sizing:border-box}
+.qg-advent img,.qg-advent svg{max-width:100%;height:auto;display:block}
+.qg-advent button,.qg-advent input,.qg-advent textarea,.qg-advent select{
+  font:inherit;color:inherit;
+}
+
+.qg-advent__kopf{
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  gap:.75rem;margin-bottom:1.5rem;
+}
+.qg-advent__logo{
+  width:min(72vw,280px);height:auto;
+}
+.qg-advent__eyebrow{
+  font-family:var(--qg-font-text);
+  font-weight:600;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--qg-gruen-tief);
+  background:var(--qg-gruen-hell);
+  padding:.35rem .8rem;border-radius:999px;
+}
+.qg-advent__titel{
+  font-family:var(--qg-font-head);
+  font-weight:700;font-stretch:85%;
+  letter-spacing:-.02em;word-spacing:.06em;
+  line-height:1.1;
+  color:var(--qg-gruen-dunkel);
+  font-size:clamp(1.7rem,6vw,2.6rem);
+  margin:0;
+}
+.qg-advent__titel .qg-advent__akzent{
+  font-family:var(--qg-font-akzent);
+  font-weight:400;font-stretch:normal;letter-spacing:0;
+  color:var(--qg-akzent);
+}
+.qg-advent__lead{
+  color:var(--qg-text-2);max-width:36rem;margin:0;
+  font-size:1.05rem;
+}
+.qg-advent__hinweis{
+  display:inline-block;
+  background:var(--qg-ph-bg);color:var(--qg-ph-text);
+  border:2px dashed var(--qg-ph-rand);
+  border-radius:8px;padding:.35rem .7rem;
+  font-size:.95rem;font-weight:600;
+  margin:.25rem 0 0;
+}
+.qg-advent__status{
+  margin:.5rem 0 0;color:var(--qg-text-2);font-size:.95rem;
+}
+
+/* Türchen-Raster, mobile first */
+.qg-advent__raster{
+  list-style:none;margin:1.5rem 0 0;padding:0;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:.55rem;
+}
+@media (min-width:390px){
+  .qg-advent__raster{grid-template-columns:repeat(4,1fr);gap:.65rem}
+}
+@media (min-width:700px){
+  .qg-advent__raster{grid-template-columns:repeat(6,1fr);gap:.85rem}
+}
+
+.qg-advent__tuer{
+  appearance:none;-webkit-appearance:none;
+  background:transparent;border:0;padding:0;margin:0;
+  width:100%;cursor:pointer;
+  position:relative;
+  display:flex;align-items:center;justify-content:center;
+  aspect-ratio:1;
+  border-radius:50%;
+  color:var(--qg-gruen-tief);
+  min-height:44px;
+}
+.qg-advent__tuer:focus-visible{
+  outline:3px solid var(--qg-gruen-dunkel);
+  outline-offset:3px;
+}
+.qg-advent__tuer .qg-advent__klee{
+  width:100%;height:100%;
+  overflow:visible;
+}
+.qg-advent__tuer .qg-advent__klee g{
+  fill:var(--qg-gruen-hell);
+  stroke:#fff;
+  stroke-width:3;
+  transition:fill .25s ease, opacity .25s ease, filter .25s ease;
+}
+.qg-advent__zahl{
+  position:absolute;inset:0;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--qg-font-head);
+  font-weight:700;font-stretch:85%;
+  font-size:clamp(1.05rem,4.6vw,1.55rem);
+  letter-spacing:-.02em;
+  color:var(--qg-gruen-tief);
+  text-shadow:0 1px 0 rgba(255,255,255,.55);
+  pointer-events:none;
+  line-height:1;
+}
+.qg-advent__tuer.is-offen .qg-advent__klee g{
+  fill:var(--qg-gruen-zart);
+}
+.qg-advent__tuer.is-offen .qg-advent__zahl{
+  color:var(--qg-akzent);
+}
+.qg-advent__tuer.is-gesperrt{
+  cursor:not-allowed;
+}
+.qg-advent__tuer.is-gesperrt .qg-advent__klee g{
+  fill:#D9E2CF;
+  opacity:.9;
+}
+.qg-advent__tuer.is-gesperrt .qg-advent__zahl{
+  color:var(--qg-text-2);
+  text-shadow:none;
+}
+.qg-advent__tuer:hover:not(.is-gesperrt) .qg-advent__klee{
+  filter:drop-shadow(0 6px 10px rgba(7,79,55,.18));
+}
+.qg-advent__tuer.is-oeffnet .qg-advent__klee{
+  animation:qg-advent-wippen .55s ease;
+}
+
+@keyframes qg-advent-wippen{
+  0%{transform:scale(1) rotate(0)}
+  35%{transform:scale(1.08) rotate(-6deg)}
+  70%{transform:scale(.96) rotate(4deg)}
+  100%{transform:scale(1) rotate(0)}
+}
+
+/* Dialog */
+.qg-advent__dialog[hidden]{display:none}
+.qg-advent__dialog{
+  position:fixed;inset:0;z-index:80;
+  display:flex;align-items:flex-end;justify-content:center;
+  padding:1rem 1rem calc(1rem + env(safe-area-inset-bottom));
+}
+@media (min-width:700px){
+  .qg-advent__dialog{align-items:center}
+}
+.qg-advent__dialog-bg{
+  position:absolute;inset:0;
+  background:rgba(4,53,37,.45);
+  border:0;padding:0;width:100%;height:100%;cursor:pointer;
+}
+.qg-advent__dialog-karte{
+  position:relative;z-index:1;
+  width:min(100%,520px);
+  max-height:min(86svh,720px);
+  overflow:auto;
+  background:var(--qg-weiss);
+  color:var(--qg-text);
+  border-radius:28px;
+  box-shadow:var(--qg-schatten);
+  padding:1.4rem 1.3rem 1.5rem;
+  border:1px solid var(--qg-linie);
+}
+.qg-advent__dialog-klee{
+  width:72px;height:72px;margin:0 auto .6rem;
+}
+.qg-advent__dialog-klee g{fill:var(--qg-gruen-hell);stroke:#fff;stroke-width:3}
+.qg-advent__dialog h2{
+  font-family:var(--qg-font-head);
+  font-weight:700;font-stretch:85%;
+  letter-spacing:-.02em;
+  color:var(--qg-gruen-dunkel);
+  font-size:1.55rem;line-height:1.15;margin:0 0 .35rem;
+  text-align:center;
+}
+.qg-advent__dialog h2 .qg-advent__akzent{
+  font-family:var(--qg-font-akzent);font-weight:400;color:var(--qg-akzent);
+}
+.qg-advent__dialog p{margin:0 0 .85rem;color:var(--qg-text-2)}
+.qg-advent__badge-beispiel{
+  display:inline-block;
+  background:var(--qg-ph-bg);color:var(--qg-ph-text);
+  border:2px dashed var(--qg-ph-rand);
+  border-radius:8px;padding:.1rem .45rem;
+  font-size:.85rem;font-weight:600;margin-bottom:.7rem;
+}
+.qg-advent__dialog-actions{
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1rem;
+}
+.qg-advent__btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  min-height:48px;padding:.75rem 1.4rem;
+  border-radius:999px;
+  font-family:var(--qg-font-text);font-weight:600;font-size:1.02rem;line-height:1.2;
+  text-decoration:none;border:2px solid transparent;cursor:pointer;
+  background:var(--qg-gruen-dunkel);color:#fff;
+}
+.qg-advent__btn:hover{background:var(--qg-gruen-tief)}
+.qg-advent__btn:focus-visible{outline:3px solid var(--qg-gruen-dunkel);outline-offset:3px}
+.qg-advent__btn--hell{background:var(--qg-gruen-hell);color:var(--qg-gruen-tief)}
+.qg-advent__btn--hell:hover{background:#A3D82A}
+.qg-advent__btn--rand{
+  background:transparent;color:var(--qg-gruen-dunkel);border-color:var(--qg-gruen-dunkel);
+}
+.qg-advent__btn--rand:hover{background:var(--qg-gruen-zart)}
+.qg-advent__btn[disabled]{opacity:.55;cursor:not-allowed}
+
+/* Wunsch-Glas */
+.qg-advent__glas-block,
+.qg-advent__tanne-block{
+  margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--qg-linie);
+}
+.qg-advent__glas-block h2,
+.qg-advent__tanne-block h2{
+  font-family:var(--qg-font-head);
+  font-weight:700;font-stretch:85%;letter-spacing:-.02em;
+  color:var(--qg-gruen-dunkel);
+  font-size:clamp(1.4rem,4.5vw,2rem);
+  margin:0 0 .4rem;text-align:center;
+}
+.qg-advent__glas-block h2 .qg-advent__akzent,
+.qg-advent__tanne-block h2 .qg-advent__akzent{
+  font-family:var(--qg-font-akzent);font-weight:400;color:var(--qg-akzent);
+}
+.qg-advent__form{
+  display:grid;gap:.7rem;max-width:520px;margin:1rem auto 0;
+}
+.qg-advent__form label{font-weight:600;color:var(--qg-gruen-dunkel);display:block;margin-bottom:.25rem}
+.qg-advent__form input,
+.qg-advent__form textarea{
+  width:100%;max-width:100%;
+  background:#fff;border:1px solid var(--qg-linie);border-radius:12px;
+  padding:.7rem .8rem;font-size:1rem; /* iOS: kein Zoom bei Fokus */
+}
+.qg-advent__form input:focus-visible,
+.qg-advent__form textarea:focus-visible{
+  outline:3px solid var(--qg-gruen-dunkel);outline-offset:2px;
+}
+.qg-advent__honig{
+  position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;
+}
+.qg-advent__check{display:flex;gap:.6rem;align-items:flex-start;font-weight:400;color:var(--qg-text)}
+.qg-advent__check input{width:1.15rem;height:1.15rem;margin-top:.2rem;flex:none;accent-color:var(--qg-gruen-dunkel)}
+.qg-advent__zeichen{font-size:.9rem;color:var(--qg-text-2);text-align:right}
+
+.qg-advent__glas-buehne{
+  position:relative;
+  width:min(100%,320px);
+  margin:1.5rem auto 0;
+  min-height:280px;
+}
+.qg-advent__glas-svg{width:100%;height:auto}
+.qg-advent__glas-fuellung{
+  position:absolute;left:18%;right:18%;bottom:12%;
+  height:20%;
+  display:flex;flex-wrap:wrap;align-content:flex-end;justify-content:center;
+  gap:2px;overflow:hidden;pointer-events:none;
+}
+.qg-advent__glas-fuellung .qg-advent__mini-klee{
+  width:22px;height:22px;
+}
+.qg-advent__fallend{
+  position:absolute;left:50%;top:0;width:36px;height:36px;
+  margin-left:-18px;z-index:2;pointer-events:none;
+  animation:qg-advent-fallen .9s ease-in forwards;
+}
+@keyframes qg-advent-fallen{
+  0%{transform:translateY(-20px) rotate(-20deg);opacity:0}
+  15%{opacity:1}
+  100%{transform:translateY(210px) rotate(18deg);opacity:1}
+}
+
+/* Tanne: geometrische Form in CD-Farben, kein fremdes Motiv.
+   Im Bestand lag keine Weihnachtstanne vor (siehe ANLEITUNG). */
+.qg-advent__tanne-buehne{
+  position:relative;
+  width:min(100%,420px);
+  margin:1.25rem auto 0;
+}
+.qg-advent__tanne-svg{width:100%;height:auto;overflow:visible}
+.qg-advent__anhaenger{
+  position:absolute;width:44px;height:44px;padding:0;border:0;background:transparent;
+  cursor:pointer;transform:translate(-50%,-50%);
+}
+.qg-advent__anhaenger:focus-visible{outline:3px solid var(--qg-gruen-dunkel);outline-offset:2px;border-radius:50%}
+.qg-advent__anhaenger .qg-advent__klee{width:44px;height:44px}
+.qg-advent__anhaenger .qg-advent__klee g{fill:var(--qg-gruen-hell);stroke:#fff;stroke-width:3}
+.qg-advent__tooltip{
+  position:absolute;z-index:5;
+  bottom:110%;left:50%;transform:translateX(-50%);
+  background:var(--qg-weiss);color:var(--qg-text);
+  border:1px solid var(--qg-linie);border-radius:12px;
+  box-shadow:var(--qg-schatten);
+  padding:.55rem .7rem;width:max-content;max-width:220px;
+  font-size:.9rem;line-height:1.4;text-align:left;
+}
+.qg-advent__tooltip[hidden]{display:none}
+.qg-advent__leer{text-align:center;color:var(--qg-text-2)}
+
+/* Admin */
+.qg-advent-admin{max-width:860px}
+.qg-advent-admin__warn{
+  background:var(--qg-ph-bg);color:var(--qg-ph-text);
+  border:2px dashed var(--qg-ph-rand);
+  border-radius:var(--qg-radius);
+  padding:1rem 1.1rem;margin:0 0 1.25rem;
+}
+.qg-advent-admin table{width:100%;border-collapse:collapse;font-size:.95rem}
+.qg-advent-admin th{
+  text-align:left;font-weight:600;color:var(--qg-gruen-dunkel);
+  letter-spacing:.04em;text-transform:uppercase;font-size:.75rem;
+  border-bottom:2px solid var(--qg-gruen-dunkel);padding:.5rem .4rem;
+}
+.qg-advent-admin td{border-bottom:1px solid var(--qg-linie);padding:.55rem .4rem;vertical-align:top}
+.qg-advent-admin__export{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+
+@media (prefers-reduced-motion:reduce){
+  .qg-advent *{transition:none!important;animation:none!important}
+  .qg-advent__fallend{animation:none;transform:translateY(210px)}
+}
+
+.qg-advent__sr{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+
+.qg-advent-admin td:last-child{white-space:normal}
+.qg-advent-admin td .qg-advent__btn{min-height:40px;padding:.4rem .9rem;font-size:.9rem;margin:.15rem .15rem .15rem 0}

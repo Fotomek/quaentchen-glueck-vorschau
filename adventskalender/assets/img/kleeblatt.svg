@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Quelle (1:1 übernommen, nur Farbe über CSS/fill änderbar):
+  /workspace/kunden/quaentchen-glueck/site/landingpage/_build/generate.py
+  Funktion klee(), Zeilen 83–88, Kommentar: „vierblättriges Kleeblatt aus Herzen, selbst gezeichnet“.
+  Identisch verwendet in:
+  - site/landingpage (Variante B: .kreis-klee; Variante C: .hero-klee)
+  - github-vorschau/index.html (lokale Kopie der LP)
+  Pfad der Herzform:
+  M0 0C-30-18-33-48-16-53C-7-56 0-49 0-42C0-49 7-56 16-53C33-48 30-18 0 0Z
+  rotiert 45 / 135 / 225 / 315, viewBox -60 -60 120 120, fill Website-Hellgrün #92CB0D, stroke #fff, stroke-width 3.
+  Hinweis: In der Live-Vorschau https://fotomek.github.io/quaentchen-glueck-vorschau/ (Stand Abruf 02.12.2026)
+  ist dieses Inline-SVG derzeit nicht mehr im HTML enthalten (neuere LP-Struktur).
+  Es ist das eindeutige, selbst gezeichnete Kleeblatt-Icon der Website-Codebasis.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -60 120 120" role="img" aria-label="Kleeblatt">
+  <g fill="#92CB0D" stroke="#fff" stroke-width="3">
+    <path d="M0 0C-30-18-33-48-16-53C-7-56 0-49 0-42C0-49 7-56 16-53C33-48 30-18 0 0Z" transform="rotate(45)"/>
+    <path d="M0 0C-30-18-33-48-16-53C-7-56 0-49 0-42C0-49 7-56 16-53C33-48 30-18 0 0Z" transform="rotate(135)"/>
+    <path d="M0 0C-30-18-33-48-16-53C-7-56 0-49 0-42C0-49 7-56 16-53C33-48 30-18 0 0Z" transform="rotate(225)"/>
+    <path d="M0 0C-30-18-33-48-16-53C-7-56 0-49 0-42C0-49 7-56 16-53C33-48 30-18 0 0Z" transform="rotate(315)"/>
+  </g>
+</svg>
